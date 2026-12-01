@@ -1,6 +1,8 @@
-# Fabrizio - Job Pipeline - daily digest (2026-11-27)
+# Fabrizio - Job Pipeline - daily digest (2026-12-01)
 
-_No new matches today. Existing open roles below._
+## New other matches (1)
+- **[48 match] Candidate Experience Specialist, Contractor (EMEA)** - GitLab | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea
 
 ## Still open - not yet applied (26)
 - **[100 HIGH] Virtual Assistant** - scale Army Careers | Egypt
