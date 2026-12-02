@@ -1,8 +1,9 @@
-# Fabrizio - Job Pipeline - daily digest (2026-12-01)
+# Fabrizio - Job Pipeline - daily digest (2026-12-02)
 
 ## New other matches (1)
-- **[48 match] Candidate Experience Specialist, Contractor (EMEA)** - GitLab | Anywhere in the World
-    - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea
+- **[39 match] Community Specialist (Support & Social Media) - Remote** - Meowtel | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote
+    - tools required: slack, zoom
 
 ## Still open - not yet applied (26)
 - **[100 HIGH] Virtual Assistant** - scale Army Careers | Egypt
@@ -25,12 +26,12 @@
 - **[48 match] Marketing Student Assistant** - Copenhagen Optimization
     - https://remoteOK.com/remote-jobs/remote-marketing-student-assistant-copenhagen-optimization-1137381
     - tools required: hubspot
-- **[48 match] Operations Support Specialist** - Evolve Peptides | Anywhere in the World
-    - https://weworkremotely.com/remote-jobs/evolve-peptides-operations-support-specialist
 - **[48 match] Candidate Experience Specialist, Contractor (AMER)** - GitLab | Anywhere in the World
     - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer
 - **[48 match] Candidate Experience Specialist, Contractor (AUS)** - GitLab | Anywhere in the World
     - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus
+- **[48 match] Candidate Experience Specialist, Contractor (EMEA)** - GitLab | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea
 - **[48 match] Paralegal** - Tines | Anywhere in the World
     - https://weworkremotely.com/remote-jobs/tines-paralegal
     - tools required: intercom
