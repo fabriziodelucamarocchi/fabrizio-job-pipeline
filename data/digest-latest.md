@@ -1,9 +1,6 @@
-# Fabrizio - Job Pipeline - daily digest (2026-12-02)
+# Fabrizio - Job Pipeline - daily digest (2026-12-03)
 
-## New other matches (1)
-- **[39 match] Community Specialist (Support & Social Media) - Remote** - Meowtel | Anywhere in the World
-    - https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote
-    - tools required: slack, zoom
+_No new matches today. Existing open roles below._
 
 ## Still open - not yet applied (26)
 - **[100 HIGH] Virtual Assistant** - scale Army Careers | Egypt
@@ -19,8 +16,6 @@
     - tools required: shopify, quickbooks
 - **[57 HIGH] Academic Dean for MiaPrep Online Academy of Ohio** - Miaplaza | 40-48 USD
     - https://remoteOK.com/remote-jobs/remote-academic-dean-for-miaprep-online-academy-of-ohio-miaplaza-1137479
-- **[51 HIGH] MEDICAL VIRTUAL ASSISTANT** - Vital Virtuals Global HR Solutions LLC | Latin America Only
-    - https://weworkremotely.com/remote-jobs/vital-virtuals-global-hr-solutions-llc-medical-virtual-assistant
 - **[48 match] Marketing Operations & Automation Specialist** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/scale%20Army%20Careers/c68d590f-4797-4a5f-8a54-4aa0eef76bcf
 - **[48 match] Marketing Student Assistant** - Copenhagen Optimization
@@ -66,6 +61,9 @@
     - tools required: asana, clickup
 - **[39 match] Business Services Team Manager** - Canonical | Anywhere
     - https://jobicy.com/jobs/156580-business-services-team-manager
+- **[39 match] Community Specialist (Support & Social Media) - Remote** - Meowtel | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote
+    - tools required: slack, zoom
 - **[36 match] Lead Generation Specialist** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/scale%20Army%20Careers/115bc71e-68c8-47dc-a353-048916bcc5cf
     - tools required: hubspot
