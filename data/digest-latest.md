@@ -1,8 +1,8 @@
-# Fabrizio - Job Pipeline - daily digest (2026-12-03)
+# Fabrizio - Job Pipeline - daily digest (2026-12-04)
 
 _No new matches today. Existing open roles below._
 
-## Still open - not yet applied (26)
+## Still open - not yet applied (24)
 - **[100 HIGH] Virtual Assistant** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/003e0509-13fe-42cd-9a1f-73e4b46b8ead
 - **[81 HIGH] Executive Assistant** - LaunchDarkly | Anywhere in the World
@@ -14,13 +14,8 @@ _No new matches today. Existing open roles below._
 - **[60 HIGH] Remote Office Assistant** - Coalition Technologies  | Worldwide | $31,2k- $52k
     - https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
     - tools required: shopify, quickbooks
-- **[57 HIGH] Academic Dean for MiaPrep Online Academy of Ohio** - Miaplaza | 40-48 USD
-    - https://remoteOK.com/remote-jobs/remote-academic-dean-for-miaprep-online-academy-of-ohio-miaplaza-1137479
 - **[48 match] Marketing Operations & Automation Specialist** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/scale%20Army%20Careers/c68d590f-4797-4a5f-8a54-4aa0eef76bcf
-- **[48 match] Marketing Student Assistant** - Copenhagen Optimization
-    - https://remoteOK.com/remote-jobs/remote-marketing-student-assistant-copenhagen-optimization-1137381
-    - tools required: hubspot
 - **[48 match] Candidate Experience Specialist, Contractor (AMER)** - GitLab | Anywhere in the World
     - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer
 - **[48 match] Candidate Experience Specialist, Contractor (AUS)** - GitLab | Anywhere in the World
@@ -67,6 +62,9 @@ _No new matches today. Existing open roles below._
 - **[36 match] Lead Generation Specialist** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/scale%20Army%20Careers/115bc71e-68c8-47dc-a353-048916bcc5cf
     - tools required: hubspot
+- **[36 match] Telehealth Endocrinologist Evenings Fridays and or Weekends** - Allara
+    - https://remoteOK.com/remote-jobs/remote-telehealth-endocrinologist-evenings-fridays-and-or-weekends-allara-1137709
+    - tools required: zoom
 
 ---
 _Apply-ready but nothing is sent automatically. Review, then apply yourself._
