@@ -1,8 +1,40 @@
-# Fabrizio - Job Pipeline - daily digest (2026-12-04)
+# Fabrizio - Job Pipeline - daily digest (2026-12-08)
 
-_No new matches today. Existing open roles below._
+## New HIGH matches (3)
+- **[81 HIGH] Executive Assistant** - LaunchDarkly | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+    - tools required: slack, zoom
+- **[78 HIGH] Executive Assistant** - Maven Clinic | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
+    - tools required: slack
+- **[69 HIGH] Enablement Operations Manager** - GitLab | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/gitlab-enablement-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
+    - tools required: slack, salesforce
 
-## Still open - not yet applied (24)
+## New other matches (9)
+- **[48 match] Paralegal** - Tines | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+    - tools required: intercom
+- **[48 match] Candidate Experience Specialist, Contractor (EMEA)** - GitLab | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
+- **[48 match] Candidate Experience Specialist, Contractor (AUS)** - GitLab | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
+- **[48 match] Candidate Experience Specialist, Contractor (AMER)** - GitLab | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
+- **[45 match] GRC Analyst** - Tines | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+- **[42 match] Customer Onboarding Specialist for Company Incorporations (Full Time)** - Flag Theory | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+- **[42 match] International People Ops Analyst, Benefits** - Cribl | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/cribl-international-people-ops-analyst-benefits?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
+    - tools required: slack, jira
+- **[42 match] Cleaning Operations Coordinator** - Stayd Collective | Latin America Only
+    - https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
+- **[39 match] Community Specialist (Support & Social Media) - Remote** - Meowtel | Anywhere in the World
+    - https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+    - tools required: slack, zoom
+
+## Still open - not yet applied (21)
 - **[100 HIGH] Virtual Assistant** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/003e0509-13fe-42cd-9a1f-73e4b46b8ead
 - **[81 HIGH] Executive Assistant** - LaunchDarkly | Anywhere in the World
@@ -25,8 +57,6 @@ _No new matches today. Existing open roles below._
 - **[48 match] Paralegal** - Tines | Anywhere in the World
     - https://weworkremotely.com/remote-jobs/tines-paralegal
     - tools required: intercom
-- **[45 match] Admin Assistant** - scale Army Careers | Argentina
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/15ceac8a-d9b5-41fb-bfca-b018a0abfb0c
 - **[45 match] Property Operations Coordinator** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/bd3d2c02-f67e-4d54-83bd-ae6b9694b9fc
     - tools required: asana
@@ -38,9 +68,6 @@ _No new matches today. Existing open roles below._
     - tools required: asana, zoom, microsoft teams
 - **[42 match] Estimator / Admin Assistant** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/79d3a011-df93-44be-a6cd-14a00d012b57
-- **[42 match] HIL Support Specialist** - Extend Your Team
-    - https://remoteOK.com/remote-jobs/remote-hil-support-specialist-extend-your-team-1137711
-    - tools required: asana, slack, zendesk
 - **[42 match] International People Ops Analyst, Benefits** - Cribl | Anywhere in the World
     - https://weworkremotely.com/remote-jobs/cribl-international-people-ops-analyst-benefits
     - tools required: slack, jira
@@ -62,9 +89,6 @@ _No new matches today. Existing open roles below._
 - **[36 match] Lead Generation Specialist** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/scale%20Army%20Careers/115bc71e-68c8-47dc-a353-048916bcc5cf
     - tools required: hubspot
-- **[36 match] Telehealth Endocrinologist Evenings Fridays and or Weekends** - Allara
-    - https://remoteOK.com/remote-jobs/remote-telehealth-endocrinologist-evenings-fridays-and-or-weekends-allara-1137709
-    - tools required: zoom
 
 ---
 _Apply-ready but nothing is sent automatically. Review, then apply yourself._

@@ -103,7 +103,7 @@
       "clickup"
     ],
     "key": "ashby:0f8b0c84-bb4d-48b9-a6b4-a741304018f8",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "location": "Egypt",
     "match_reasons": [
       "calendar",
@@ -130,7 +130,7 @@
       "hubspot"
     ],
     "key": "ashby:115bc71e-68c8-47dc-a353-048916bcc5cf",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "location": "Egypt",
     "match_reasons": [
       "scheduling",
@@ -173,7 +173,7 @@
     "salary": "",
     "score": 45,
     "source": "ashby",
-    "status": "new",
+    "status": "stale",
     "title": "Admin Assistant",
     "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/15ceac8a-d9b5-41fb-bfca-b018a0abfb0c"
   },
@@ -353,7 +353,7 @@
       "microsoft teams"
     ],
     "key": "ashby:23b910d3-9c3f-42cf-b4ea-0cbf3a8c8619",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "location": "Egypt",
     "match_reasons": [
       "scheduling",
@@ -381,7 +381,7 @@
       "clickup"
     ],
     "key": "ashby:25326a69-866d-413d-ab92-33cc48d2eb5b",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "location": "Remote",
     "match_reasons": [
       "calendar",
@@ -717,7 +717,7 @@
     "first_seen": "2026-11-23",
     "gaps": [],
     "key": "ashby:79d3a011-df93-44be-a6cd-14a00d012b57",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "location": "Egypt",
     "match_reasons": [
       "assistant",
@@ -1153,7 +1153,7 @@
       "clickup"
     ],
     "key": "ashby:ac414845-a654-4b65-8d0b-f12b3e9bd602",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "location": "Egypt",
     "match_reasons": [
       "documentation",
@@ -1218,7 +1218,7 @@
       "asana"
     ],
     "key": "ashby:bd3d2c02-f67e-4d54-83bd-ae6b9694b9fc",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "location": "Egypt",
     "match_reasons": [
       "assistant",
@@ -2049,7 +2049,7 @@
     "salary": "",
     "score": 36,
     "source": "remoteok",
-    "status": "new",
+    "status": "stale",
     "title": "Telehealth Endocrinologist Evenings Fridays and or Weekends",
     "url": "https://remoteOK.com/remote-jobs/remote-telehealth-endocrinologist-evenings-fridays-and-or-weekends-allara-1137709"
   },
@@ -2080,7 +2080,7 @@
     "salary": "",
     "score": 42,
     "source": "remoteok",
-    "status": "new",
+    "status": "stale",
     "title": "HIL Support Specialist",
     "url": "https://remoteOK.com/remote-jobs/remote-hil-support-specialist-extend-your-team-1137711"
   },
@@ -2093,7 +2093,7 @@
       "quickbooks"
     ],
     "key": "remotive:1680495",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "location": "Worldwide",
     "match_reasons": [
       "assistant",
@@ -2305,6 +2305,34 @@
     "title": "International People Ops Analyst, Benefits",
     "url": "https://weworkremotely.com/remote-jobs/cribl-international-people-ops-analyst-benefits"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/cribl-international-people-ops-analyst-benefits?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs": {
+    "company": "Cribl",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [
+      "slack",
+      "jira"
+    ],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/cribl-international-people-ops-analyst-benefits?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "documentation",
+      "coordination",
+      "organization",
+      "async",
+      "asynchronous",
+      "google workspace",
+      "slack"
+    ],
+    "published": "Mon, 23 Nov 2026 06:02:10 +0000",
+    "salary": "",
+    "score": 42,
+    "source": "wwr",
+    "status": "new",
+    "title": "International People Ops Analyst, Benefits",
+    "url": "https://weworkremotely.com/remote-jobs/cribl-international-people-ops-analyst-benefits?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/davita-sr-manager-crm-operations": {
     "company": "DaVita",
     "cover_letter": false,
@@ -2431,6 +2459,31 @@
     "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
     "url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs": {
+    "company": "Flag Theory",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "calendar",
+      "email",
+      "documentation",
+      "organization",
+      "written",
+      "google workspace",
+      "excel"
+    ],
+    "published": "Wed, 28 Oct 2026 15:26:29 +0000",
+    "salary": "",
+    "score": 42,
+    "source": "wwr",
+    "status": "new",
+    "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
+    "url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/flagstar-bank-director-executive-sales-officer-flagstar-financial-leasing-technology-vendor": {
     "company": "Flagstar Bank",
     "cover_letter": false,
@@ -2483,6 +2536,31 @@
     "title": "Candidate Experience Specialist, Contractor (AMER)",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs": {
+    "company": "GitLab",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "scheduling",
+      "documentation",
+      "coordination",
+      "organization",
+      "async",
+      "asynchronous",
+      "google workspace"
+    ],
+    "published": "Tue, 24 Nov 2026 18:31:23 +0000",
+    "salary": "",
+    "score": 48,
+    "source": "wwr",
+    "status": "new",
+    "title": "Candidate Experience Specialist, Contractor (AMER)",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus": {
     "company": "GitLab",
     "cover_letter": false,
@@ -2508,6 +2586,31 @@
     "title": "Candidate Experience Specialist, Contractor (AUS)",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs": {
+    "company": "GitLab",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "scheduling",
+      "documentation",
+      "coordination",
+      "organization",
+      "async",
+      "asynchronous",
+      "google workspace"
+    ],
+    "published": "Wed, 25 Nov 2026 18:33:00 +0000",
+    "salary": "",
+    "score": 48,
+    "source": "wwr",
+    "status": "new",
+    "title": "Candidate Experience Specialist, Contractor (AUS)",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea": {
     "company": "GitLab",
     "cover_letter": false,
@@ -2532,6 +2635,63 @@
     "status": "new",
     "title": "Candidate Experience Specialist, Contractor (EMEA)",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea"
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs": {
+    "company": "GitLab",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "scheduling",
+      "documentation",
+      "coordination",
+      "organization",
+      "async",
+      "asynchronous",
+      "google workspace"
+    ],
+    "published": "Mon, 30 Nov 2026 18:33:25 +0000",
+    "salary": "",
+    "score": 48,
+    "source": "wwr",
+    "status": "new",
+    "title": "Candidate Experience Specialist, Contractor (EMEA)",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/gitlab-enablement-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs": {
+    "company": "GitLab",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [
+      "slack",
+      "salesforce"
+    ],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/gitlab-enablement-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "scheduling",
+      "calendar",
+      "email",
+      "documentation",
+      "coordination",
+      "organization",
+      "travel",
+      "written",
+      "async",
+      "asynchronous",
+      "slack"
+    ],
+    "published": "Mon, 07 Dec 2026 06:05:05 +0000",
+    "salary": "",
+    "score": 69,
+    "source": "wwr",
+    "status": "new",
+    "title": "Enablement Operations Manager",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-enablement-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   "wwr:https://weworkremotely.com/remote-jobs/huble-technical-crm-project-manager-french-speaking": {
     "company": "Huble",
@@ -2650,6 +2810,38 @@
     "title": "Executive Assistant",
     "url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs": {
+    "company": "LaunchDarkly",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [
+      "slack",
+      "zoom"
+    ],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "title~executive assistant",
+      "executive assistant",
+      "assistant",
+      "scheduling",
+      "calendar",
+      "administrative",
+      "organization",
+      "travel",
+      "written",
+      "google workspace",
+      "slack"
+    ],
+    "published": "Wed, 25 Nov 2026 06:02:45 +0000",
+    "salary": "",
+    "score": 81,
+    "source": "wwr",
+    "status": "new",
+    "title": "Executive Assistant",
+    "url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant": {
     "company": "Maven Clinic",
     "cover_letter": false,
@@ -2680,6 +2872,36 @@
     "title": "Executive Assistant",
     "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs": {
+    "company": "Maven Clinic",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [
+      "slack"
+    ],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "title~executive assistant",
+      "executive assistant",
+      "assistant",
+      "scheduling",
+      "calendar",
+      "email",
+      "coordination",
+      "organization",
+      "travel",
+      "slack"
+    ],
+    "published": "Sun, 22 Nov 2026 18:32:30 +0000",
+    "salary": "",
+    "score": 78,
+    "source": "wwr",
+    "status": "new",
+    "title": "Executive Assistant",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote": {
     "company": "Meowtel",
     "cover_letter": false,
@@ -2707,6 +2929,34 @@
     "status": "new",
     "title": "Community Specialist (Support & Social Media) - Remote",
     "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote"
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs": {
+    "company": "Meowtel",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [
+      "slack",
+      "zoom"
+    ],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "scheduling",
+      "email",
+      "documentation",
+      "administrative",
+      "written",
+      "excel",
+      "slack"
+    ],
+    "published": "Tue, 01 Dec 2026 19:47:17 +0000",
+    "salary": "",
+    "score": 39,
+    "source": "wwr",
+    "status": "new",
+    "title": "Community Specialist (Support & Social Media) - Remote",
+    "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   "wwr:https://weworkremotely.com/remote-jobs/mixmax-billing-support-analyst-philippines": {
     "company": "Mixmax",
@@ -2815,6 +3065,30 @@
     "title": "Cleaning Operations Coordinator",
     "url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs": {
+    "company": "Stayd Collective",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Latin America Only",
+    "match_reasons": [
+      "scheduling",
+      "email",
+      "coordination",
+      "written english",
+      "written",
+      "reliable"
+    ],
+    "published": "Thu, 12 Nov 2026 17:02:20 +0000",
+    "salary": "",
+    "score": 42,
+    "source": "wwr",
+    "status": "new",
+    "title": "Cleaning Operations Coordinator",
+    "url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/storyblok-ai-operations-automation-manager-europe-latam": {
     "company": "Storyblok",
     "cover_letter": false,
@@ -2919,6 +3193,31 @@
     "title": "Implementation Specialist (Variable Ops experience required)",
     "url": "https://weworkremotely.com/remote-jobs/tekion-implementation-specialist-variable-ops-experience-required"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs": {
+    "company": "Tines",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "scheduling",
+      "documentation",
+      "coordination",
+      "administrative",
+      "organization",
+      "written",
+      "excel"
+    ],
+    "published": "Mon, 07 Dec 2026 18:33:29 +0000",
+    "salary": "",
+    "score": 45,
+    "source": "wwr",
+    "status": "new",
+    "title": "GRC Analyst",
+    "url": "https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/tines-paralegal": {
     "company": "Tines",
     "cover_letter": false,
@@ -2945,6 +3244,33 @@
     "status": "new",
     "title": "Paralegal",
     "url": "https://weworkremotely.com/remote-jobs/tines-paralegal"
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs": {
+    "company": "Tines",
+    "cover_letter": false,
+    "first_seen": "2026-12-08",
+    "gaps": [
+      "intercom"
+    ],
+    "key": "wwr:https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "last_seen": "2026-12-08",
+    "location": "Anywhere in the World",
+    "match_reasons": [
+      "scheduling",
+      "calendar",
+      "calendar management",
+      "administrative",
+      "travel",
+      "notion",
+      "google workspace"
+    ],
+    "published": "Sun, 22 Nov 2026 06:02:33 +0000",
+    "salary": "",
+    "score": 48,
+    "source": "wwr",
+    "status": "new",
+    "title": "Paralegal",
+    "url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   "wwr:https://weworkremotely.com/remote-jobs/twilio-manager-technical-support": {
     "company": "Twilio",
