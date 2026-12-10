@@ -1,8 +1,6 @@
-# Fabrizio - Job Pipeline - daily digest (2026-12-08)
+# Fabrizio - Job Pipeline - daily digest (2026-12-10)
 
-## New other matches (1)
-- **[42 match] AI Workflow Automation Specialist** - scale Army Careers | Egypt
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/64fc4bb3-272d-417a-b5f1-14b4ecef269f
+_No new matches today. Existing open roles below._
 
 ## Still open - not yet applied (33)
 - **[100 HIGH] Virtual Assistant** - scale Army Careers | Egypt
@@ -56,6 +54,8 @@
 - **[42 match] Charter Sales Representative** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/23b910d3-9c3f-42cf-b4ea-0cbf3a8c8619
     - tools required: asana, zoom, microsoft teams
+- **[42 match] AI Workflow Automation Specialist** - scale Army Careers | Egypt
+    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/64fc4bb3-272d-417a-b5f1-14b4ecef269f
 - **[42 match] Estimator / Admin Assistant** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/79d3a011-df93-44be-a6cd-14a00d012b57
 - **[42 match] International People Ops Analyst, Benefits** - Cribl | Anywhere in the World
@@ -66,8 +66,6 @@
     - tools required: slack, jira
 - **[42 match] Customer Onboarding Specialist for Company Incorporations (Full Time)** - Flag Theory | Anywhere in the World
     - https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3
-- **[42 match] Customer Onboarding Specialist for Company Incorporations (Full Time)** - Flag Theory | Anywhere in the World
-    - https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 ---
 _Apply-ready but nothing is sent automatically. Review, then apply yourself._
