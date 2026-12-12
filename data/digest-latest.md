@@ -1,6 +1,19 @@
-# Fabrizio - Job Pipeline - daily digest (2026-12-11)
+# Fabrizio - Job Pipeline - daily digest (2026-12-12)
 
-_No new matches today. Existing open roles below._
+## New HIGH matches (2)
+- **[100 HIGH] AI-Native Executive Assistant** - scale Army Careers | Egypt
+    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/5b84a7a1-61b8-4720-b2e0-2e83233cf211
+    - tools required: asana
+- **[63 HIGH] Business Operations & Admin Coordinator** - D2B
+    - https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848
+    - tools required: shopify
+
+## New other matches (2)
+- **[45 match] Project Manager** - scale Army Careers | Egypt
+    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/c011934c-2fec-4091-826c-360ce29b4f1c
+    - tools required: asana
+- **[45 match] AI Implementation & Transformation Specialist** - scale Army Careers | Egypt
+    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/640f8021-d913-44c8-a937-e0965c1c2990
 
 ## Still open - not yet applied (33)
 - **[100 HIGH] Virtual Assistant** - scale Army Careers | Egypt
