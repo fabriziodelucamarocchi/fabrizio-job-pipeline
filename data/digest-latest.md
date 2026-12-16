@@ -1,11 +1,11 @@
 # Fabrizio - Job Pipeline - daily digest (2026-12-16)
 
-## New HIGH matches (1)
-- **[57 HIGH] E-commerce Operations Coordinator** - scale Army Careers | Egypt
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/18d1a600-e002-4684-8d61-f185017f4fae
-    - tools required: shopify, clickup
+## New other matches (1)
+- **[39 match] E-commerce Support Rep** - scale Army Careers | Egypt
+    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/a54394ed-6c0d-47eb-9769-989785b482d9
+    - tools required: hubspot
 
-## Still open - not yet applied (39)
+## Still open - not yet applied (40)
 - **[100 HIGH] AI-Native Executive Assistant** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/5b84a7a1-61b8-4720-b2e0-2e83233cf211
     - tools required: asana
@@ -30,6 +30,9 @@
 - **[60 HIGH] Remote Office Assistant** - Coalition Technologies  | Worldwide | $31,2k- $52k
     - https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
     - tools required: shopify, quickbooks
+- **[57 HIGH] E-commerce Operations Coordinator** - scale Army Careers | Egypt
+    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/18d1a600-e002-4684-8d61-f185017f4fae
+    - tools required: shopify, clickup
 - **[54 HIGH] Operations & MKT Project Specialist** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/a728f15d-3e69-4876-b442-ae66382bbb95
     - tools required: slack, shopify
@@ -69,8 +72,6 @@
 - **[42 match] Charter Sales Representative** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/23b910d3-9c3f-42cf-b4ea-0cbf3a8c8619
     - tools required: asana, zoom, microsoft teams
-- **[42 match] AI Workflow Automation Specialist** - scale Army Careers | Egypt
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/64fc4bb3-272d-417a-b5f1-14b4ecef269f
 
 ---
 _Apply-ready but nothing is sent automatically. Review, then apply yourself._
