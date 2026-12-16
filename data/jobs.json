@@ -27,7 +27,7 @@
     "salary": "",
     "score": 100,
     "source": "ashby",
-    "status": "new",
+    "status": "stale",
     "title": "Virtual Assistant",
     "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/003e0509-13fe-42cd-9a1f-73e4b46b8ead"
   },
@@ -103,7 +103,7 @@
       "clickup"
     ],
     "key": "ashby:0f8b0c84-bb4d-48b9-a6b4-a741304018f8",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "calendar",
@@ -130,7 +130,7 @@
       "hubspot"
     ],
     "key": "ashby:115bc71e-68c8-47dc-a353-048916bcc5cf",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "scheduling",
@@ -234,6 +234,36 @@
     "title": "Digital Marketing & Content Specialist",
     "url": "https://jobs.ashbyhq.com/scale%20Army%20Careers/18c7c0d8-fd86-49cb-8209-f07d22ab5e85"
   },
+  "ashby:18d1a600-e002-4684-8d61-f185017f4fae": {
+    "company": "scale Army Careers",
+    "cover_letter": false,
+    "first_seen": "2026-12-16",
+    "gaps": [
+      "shopify",
+      "clickup"
+    ],
+    "key": "ashby:18d1a600-e002-4684-8d61-f185017f4fae",
+    "last_seen": "2026-12-16",
+    "location": "Egypt",
+    "match_reasons": [
+      "scheduling",
+      "calendar",
+      "documentation",
+      "coordination",
+      "administrative",
+      "organization",
+      "travel",
+      "google workspace",
+      "clickup"
+    ],
+    "published": "2026-12-15T19:59:06.379+00:00",
+    "salary": "",
+    "score": 57,
+    "source": "ashby",
+    "status": "new",
+    "title": "E-commerce Operations Coordinator",
+    "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/18d1a600-e002-4684-8d61-f185017f4fae"
+  },
   "ashby:197a37ac-423f-409a-997d-d8a4a3f63730": {
     "company": "scale Army Careers",
     "cover_letter": false,
@@ -293,7 +323,7 @@
       "hubspot"
     ],
     "key": "ashby:1c734c9c-2de3-4048-b599-baf8847ab782",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "scheduling",
@@ -409,7 +439,7 @@
       "clickup"
     ],
     "key": "ashby:25326a69-866d-413d-ab92-33cc48d2eb5b",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Remote",
     "match_reasons": [
       "calendar",
@@ -642,7 +672,7 @@
       "asana"
     ],
     "key": "ashby:5b84a7a1-61b8-4720-b2e0-2e83233cf211",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "title~executive assistant",
@@ -757,7 +787,7 @@
     "first_seen": "2026-12-12",
     "gaps": [],
     "key": "ashby:640f8021-d913-44c8-a937-e0965c1c2990",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "documentation",
@@ -783,7 +813,7 @@
     "first_seen": "2026-12-08",
     "gaps": [],
     "key": "ashby:64fc4bb3-272d-417a-b5f1-14b4ecef269f",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "assistant",
@@ -834,7 +864,7 @@
     "first_seen": "2026-11-23",
     "gaps": [],
     "key": "ashby:79d3a011-df93-44be-a6cd-14a00d012b57",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "assistant",
@@ -963,7 +993,7 @@
       "hubspot"
     ],
     "key": "ashby:89be925e-99df-4623-a079-366eb88d60ca",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "calendar",
@@ -1213,7 +1243,7 @@
       "shopify"
     ],
     "key": "ashby:a728f15d-3e69-4876-b442-ae66382bbb95",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "calendar",
@@ -1445,7 +1475,7 @@
       "asana"
     ],
     "key": "ashby:c011934c-2fec-4091-826c-360ce29b4f1c",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Egypt",
     "match_reasons": [
       "scheduling",
@@ -2293,7 +2323,7 @@
       "shopify"
     ],
     "key": "remoteok:1138848",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "",
     "match_reasons": [
       "scheduling",
@@ -2322,7 +2352,7 @@
       "quickbooks"
     ],
     "key": "remotive:1680495",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Worldwide",
     "match_reasons": [
       "assistant",
@@ -2694,7 +2724,7 @@
     "first_seen": "2026-12-08",
     "gaps": [],
     "key": "wwr:https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Anywhere in the World",
     "match_reasons": [
       "calendar",
@@ -2771,7 +2801,7 @@
     "first_seen": "2026-12-08",
     "gaps": [],
     "key": "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Anywhere in the World",
     "match_reasons": [
       "scheduling",
@@ -2821,7 +2851,7 @@
     "first_seen": "2026-12-08",
     "gaps": [],
     "key": "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Anywhere in the World",
     "match_reasons": [
       "scheduling",
@@ -2871,7 +2901,7 @@
     "first_seen": "2026-12-08",
     "gaps": [],
     "key": "wwr:https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Anywhere in the World",
     "match_reasons": [
       "scheduling",
@@ -3168,7 +3198,7 @@
       "zoom"
     ],
     "key": "wwr:https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Anywhere in the World",
     "match_reasons": [
       "scheduling",
@@ -3482,7 +3512,7 @@
       "intercom"
     ],
     "key": "wwr:https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "location": "Anywhere in the World",
     "match_reasons": [
       "scheduling",

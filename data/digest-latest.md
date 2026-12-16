@@ -1,19 +1,11 @@
-# Fabrizio - Job Pipeline - daily digest (2026-12-15)
+# Fabrizio - Job Pipeline - daily digest (2026-12-16)
 
-## New other matches (3)
-- **[54 HIGH] Operations & MKT Project Specialist** - scale Army Careers | Egypt
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/a728f15d-3e69-4876-b442-ae66382bbb95
-    - tools required: slack, shopify
-- **[39 match] Patient Care Specialist** - scale Army Careers | Egypt
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/1c734c9c-2de3-4048-b599-baf8847ab782
-    - tools required: hubspot
-- **[36 match] Digital Marketing & Growth Specialist** - scale Army Careers | Egypt
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/89be925e-99df-4623-a079-366eb88d60ca
-    - tools required: hubspot
+## New HIGH matches (1)
+- **[57 HIGH] E-commerce Operations Coordinator** - scale Army Careers | Egypt
+    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/18d1a600-e002-4684-8d61-f185017f4fae
+    - tools required: shopify, clickup
 
-## Still open - not yet applied (37)
-- **[100 HIGH] Virtual Assistant** - scale Army Careers | Egypt
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/003e0509-13fe-42cd-9a1f-73e4b46b8ead
+## Still open - not yet applied (39)
 - **[100 HIGH] AI-Native Executive Assistant** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/5b84a7a1-61b8-4720-b2e0-2e83233cf211
     - tools required: asana
@@ -38,6 +30,9 @@
 - **[60 HIGH] Remote Office Assistant** - Coalition Technologies  | Worldwide | $31,2k- $52k
     - https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
     - tools required: shopify, quickbooks
+- **[54 HIGH] Operations & MKT Project Specialist** - scale Army Careers | Egypt
+    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/a728f15d-3e69-4876-b442-ae66382bbb95
+    - tools required: slack, shopify
 - **[48 match] Marketing Operations & Automation Specialist** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/scale%20Army%20Careers/c68d590f-4797-4a5f-8a54-4aa0eef76bcf
 - **[48 match] Candidate Experience Specialist, Contractor (AMER)** - GitLab | Anywhere in the World
