@@ -1,11 +1,8 @@
-# Fabrizio - Job Pipeline - daily digest (2026-12-16)
+# Fabrizio - Job Pipeline - daily digest (2026-12-17)
 
-## New other matches (1)
-- **[39 match] E-commerce Support Rep** - scale Army Careers | Egypt
-    - https://jobs.ashbyhq.com/Scale%20Army%20Careers/a54394ed-6c0d-47eb-9769-989785b482d9
-    - tools required: hubspot
+_No new matches today. Existing open roles below._
 
-## Still open - not yet applied (40)
+## Still open - not yet applied (41)
 - **[100 HIGH] AI-Native Executive Assistant** - scale Army Careers | Egypt
     - https://jobs.ashbyhq.com/Scale%20Army%20Careers/5b84a7a1-61b8-4720-b2e0-2e83233cf211
     - tools required: asana
